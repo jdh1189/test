@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>메롱의 자기소개</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #25352d;
+      --green: #426b4e;
+      --lime: #d8f073;
+      --cream: #fffaf0;
+      --coral: #ff8068;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 36px;
+      background:
+        radial-gradient(circle at 12% 15%, #dff2bc 0 5px, transparent 6px),
+        radial-gradient(circle at 88% 80%, #ffd6b5 0 7px, transparent 8px),
+        #edf4e6;
+      color: var(--ink);
+      font-family: "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    }
+
+    .page {
+      width: min(1120px, 100%);
+      min-height: 650px;
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      overflow: hidden;
+      border: 3px solid var(--ink);
+      border-radius: 32px;
+      background: var(--cream);
+      box-shadow: 12px 12px 0 var(--ink);
+    }
+
+    .intro {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 52px 48px 42px;
+      overflow: hidden;
+      background: var(--lime);
+    }
+
+    .intro::after {
+      content: "";
+      position: absolute;
+      width: 260px;
+      height: 260px;
+      right: -95px;
+      bottom: -85px;
+      border: 2px solid rgb(37 53 45 / 18%);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 24px rgb(37 53 45 / 7%),
+        0 0 0 48px rgb(37 53 45 / 5%);
+    }
+
+    .eyebrow {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      position: relative;
+      z-index: 1;
+      margin: 54px 0 12px;
+      font-size: clamp(56px, 7vw, 86px);
+      line-height: 1;
+      letter-spacing: -0.08em;
+    }
+
+    .hello {
+      position: relative;
+      z-index: 1;
+      margin: 0;
+      font-size: 23px;
+      font-weight: 700;
+      line-height: 1.6;
+    }
+
+    .sticker {
+      position: relative;
+      z-index: 1;
+      width: fit-content;
+      margin-top: 32px;
+      padding: 12px 18px;
+      border: 2px solid var(--ink);
+      border-radius: 999px;
+      background: var(--cream);
+      font-size: 15px;
+      font-weight: 800;
+      transform: rotate(-4deg);
+    }
+
+    .intro-note {
+      position: relative;
+      z-index: 1;
+      margin: 60px 0 0;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .details {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 32px;
+      padding: 52px 54px;
+    }
+
+    .section-label {
+      margin: 0 0 14px;
+      color: var(--green);
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 0.12em;
+    }
+
+    h2 {
+      margin: 0 0 20px;
+      font-size: 27px;
+      letter-spacing: -0.04em;
+    }
+
+    .likes {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .likes li {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+      border: 2px solid var(--ink);
+      border-radius: 16px;
+      background: #fff;
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .likes li:last-child {
+      grid-column: 1 / -1;
+    }
+
+    .emoji {
+      font-size: 23px;
+      line-height: 1;
+    }
+
+    .dream {
+      padding: 24px 26px 26px;
+      border: 2px solid var(--ink);
+      border-radius: 20px;
+      background: #dceeff;
+    }
+
+    .dream h2 {
+      margin-bottom: 10px;
+    }
+
+    .dream p {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.65;
+      word-break: keep-all;
+    }
+
+    .dream-mark {
+      display: inline-block;
+      margin-right: 8px;
+      color: var(--coral);
+    }
+
+    footer {
+      padding-top: 20px;
+      border-top: 1px dashed rgb(37 53 45 / 35%);
+      color: #526458;
+      font-size: 13px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    @media (max-width: 760px) {
+      body {
+        padding: 20px;
+      }
+
+      .page {
+        grid-template-columns: 1fr;
+      }
+
+      .intro {
+        min-height: 390px;
+        padding: 36px 30px;
+      }
+
+      h1 {
+        margin-top: 46px;
+      }
+
+      .intro-note {
+        margin-top: 38px;
+      }
+
+      .details {
+        padding: 38px 28px;
+      }
+
+      .likes li {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="intro" aria-labelledby="title">
+      <p class="eyebrow">안녕, 반가워!</p>
+
+      <div>
+        <h1 id="title">메롱</h1>
+        <p class="hello">나를 소개할게!<br>같이 즐겁게 놀아 보자 😊</p>
+        <div class="sticker">오늘도 신나게!</div>
+      </div>
+
+      <p class="intro-note">나의 작은 취향과 캠프 목표</p>
+    </section>
+
+    <section class="details" aria-label="메롱의 좋아하는 것과 만들고 싶은 것">
+      <div>
+        <p class="section-label">MY FAVORITES</p>
+        <h2>내가 좋아하는 것</h2>
+        <ul class="likes">
+          <li><span class="emoji" aria-hidden="true">🛏️</span>침대에 누워있기</li>
+          <li><span class="emoji" aria-hidden="true">🌿</span>산책</li>
+          <li><span class="emoji" aria-hidden="true">🎈</span>아들이랑 놀기</li>
+        </ul>
+      </div>
+
+      <div class="dream">
+        <p class="section-label">AT CAMP</p>
+        <h2><span class="dream-mark" aria-hidden="true">✦</span>캠프에서 만들고 싶은 것</h2>
+        <p>친구들과 놀 수 있는<br>미니게임 만들기</p>
+      </div>
+
+      <footer>AI 도움을 받아 만들었습니다</footer>
+    </section>
+  </main>
+</body>
+</html>
